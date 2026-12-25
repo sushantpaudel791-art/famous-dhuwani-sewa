@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Famous Dhuwani Sewa | Transportation</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        /* Navigation Bar */
+
+        header {
+            background-color: #071b35;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: #ff9d00;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ff9d00;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            background: linear-gradient(120deg, #071b35, #17466d);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #ff9d00;
+            color: #071b35;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* About Section */
+
+        .about {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #071b35;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            line-height: 1.8;
+            color: #444;
+        }
+
+        /* Services Section */
+
+        .services {
+            padding: 50px 10%;
+            background-color: white;
+            text-align: center;
+        }
+
+        .services h2 {
+            color: #071b35;
+            margin-bottom: 30px;
+        }
+
+        .service-box {
+            display: inline-block;
+            background-color: #f4f6f9;
+            padding: 25px;
+            margin: 10px;
+            width: 250px;
+            border-radius: 8px;
+        }
+
+        /* Co-Founder Section */
+
+        .founder {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .founder h2 {
+            color: #071b35;
+            margin-bottom: 25px;
+        }
+
+        .founder-card {
+            background-color: white;
+            padding: 30px;
+            max-width: 400px;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        .photo-placeholder {
+            width: 150px;
+            height: 150px;
+            background-color: #dce4ed;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #071b35;
+        }
+
+
+.founder-photo-frame {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 20px;
+}
+
+
+.founder-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 25% 15%;
+}
+
+
+
+        .founder-card h3 {
+            margin-bottom: 10px;
+        }
+
+        /* Contact Section */
+
+        .contact {
+            background-color: #071b35;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            padding: 12px 20px;
+            border-radius: 5px;
+        }
+
+        .whatsapp {
+            background-color: #25D366;
+        }
+
+        .facebook {
+            background-color: #1877F2;
+        }
+
+        footer {
+            background-color: #041326;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+
+/* Our Vehicles Section */
+
+.vehicles {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.vehicles h2 {
+    color: #071b35;
+    margin-bottom: 15px;
+}
+
+.vehicle-description {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.vehicle-card {
+    background-color: #f4f6f9;
+    max-width: 650px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.vehicle-card img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.vehicle-card h3 {
+    color: #071b35;
+    margin: 20px 0 10px;
+}
+
+.vehicle-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+
+        <div class="logo">
+            FAMOUS DHUWANI SEWA
+        </div>
+
+        <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#vehicles">Our Vehicles</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+    </header>
+
+
+    <!-- Home Section -->
+
+    <section class="hero" id="home">
+
+        <h1>FAMOUS DHUWANI SEWA</h1>
+
+        <p>
+            Reliable Trailer Transportation
+            & Logistics Services
+        </p>
+
+        <a href="#contact" class="btn">
+            Contact Us
+        </a>
+
+    </section>
+
+
+    <!-- About Section -->
+
+    <section class="about" id="about">
+
+        <h2>About Our Company</h2>
+
+       <p>
+    Famous Dhuwani Sewa is a transportation
+    service business based in Gumba Chowk,
+    Hetauda, Nepal.
+
+    We specialize in transporting cement
+    industry raw materials such as clinker,
+    gypsum, and limestone.
+
+    Our regular transportation route includes
+    Sarbottam Cement Factory in Jhapa and
+    Huaxin Cement Factory in Malaykhu.
+
+    We are committed to providing reliable,
+    safe, and professional heavy cargo
+    transportation services.
+</p>
+
+    </section>
+
+
+    <!-- Services Section -->
+
+    <section class="services" id="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-box">
+            <h3>Trailer Transportation</h3>
+            <p>Transportation of goods through trailers.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Heavy Cargo</h3>
+            <p>Transportation of heavy goods and materials.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Logistics Services</h3>
+            <p>Transportation and cargo service coordination.</p>
+        </div>
+
+    </section>
+
+    
+<!-- Our Vehicles Section -->
+
+<section class="vehicles" id="vehicles">
+
+    <h2>Our Vehicles</h2>
+
+    <p class="vehicle-description">
+        Reliable Heavy-Duty Transportation
+        for Your Cargo.
+    </p>
+
+    <div class="vehicle-card">
+
+        <img
+            src="images/tata-trailer.png"
+            alt="Tata Heavy Duty Trailer Truck"
+        >
+
+        <h3>Tata Trailer</h3>
+
+        <p>
+            Reliable transportation for
+            heavy cargo and goods.
+        </p>
+
+    </div>
+
+</section>
+
+
+    <!-- Co-Founder Section -->
+
+    <section class="founder">
+
+        <h2>Meet Our Co-Founder</h2>
+
+        <div class="founder-card">
+
+ <div class="founder-photo-frame">
+    <img
+        src="images/bishnu-bidari.jpg"
+        alt="Bishnu Bidari"
+        class="founder-photo"
+    >
+</div>
+
+            <h3>Bishnu Bidari</h3>
+
+            <p>Co-Founder</p>
+
+            <p>Famous Dhuwani Sewa</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Gumba Chowk, Hetauda, Nepal</p>
+
+        <p>Phone: 9855069073</p>
+
+        <a class="whatsapp"
+           href="https://wa.me/9779855069073"
+           target="_blank">
+           WhatsApp Us
+        </a>
+
+        <a class="facebook"
+           href="https://www.facebook.com/bishnu.bidari.378"
+           target="_blank">
+           Visit Facebook
+        </a>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Famous Dhuwani Sewa.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
